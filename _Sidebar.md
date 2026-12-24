@@ -1,6 +1,7 @@
 ### [[Fleetscope-Platform-SvelteKit|Home]]
 
 - [[Home|Home]]
+- [Features](https://github.com/dawidolko/Fleetscope-Platform-SvelteKit/wiki/Home#features)
 - [[Getting Started|Getting-Started]]
 - [[Architecture|Architecture]]
 - [[Deployment|Deployment]]
