@@ -25,6 +25,10 @@ Fleetscope-Platform-SvelteKit/
 
 Each page exists in Polish at the root and in English under `/en/`: home, `map`, `registrations`, `electric`, `europe`, `my-car`, `sources`, `accessibility`, `support`. Each data page has a `+page.server.ts` that reads snapshots through the `$data` alias (pointing at `data/`) during prerender.
 
+![The voivodeship map coloured by first registrations per 1,000 inhabitants, with the Mazowieckie panel](https://raw.githubusercontent.com/dawidolko/Fleetscope-Platform-SvelteKit/main/docs/readme/map-dark.webp)
+
+![Car density for every NUTS 2 region of Europe on one map](https://raw.githubusercontent.com/dawidolko/Fleetscope-Platform-SvelteKit/main/docs/readme/europe-dark.webp)
+
 ## Data flow
 
 ```mermaid

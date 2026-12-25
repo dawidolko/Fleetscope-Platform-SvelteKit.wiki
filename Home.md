@@ -1,5 +1,7 @@
 # Fleetscope
 
+![Fleetscope: a picture of the project above a band with its logo, its name and fleetscope.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Fleetscope-Platform-SvelteKit/images/banner.jpg)
+
 Fleetscope turns official vehicle registration statistics into maps, register cards and tables: how many cars Poland registers each month and where, how fast plug-in cars are growing, how the Polish fleet compares with the rest of Europe, and how many cars like yours were registered. It is published in Polish (at `/`) and English (at `/en/`).
 
 There is no backend and no tracking. A scheduled GitHub Actions job fetches the sources once a month and commits JSON snapshots to `data/`; every page is prerendered from them by SvelteKit and served by GitHub Pages. Every screen names its source, the period it covers and the date of the last fetch.
@@ -16,6 +18,10 @@ There is no backend and no tracking. A scheduled GitHub Actions job fetches the 
 - **Cars like mine** (make, model, year by voivodeship) from the CEPiK API, shown once that API responds (see [[FAQ]]).
 - Filters live in the URL; `?embed=1` hides header and footer for an iframe.
 - Every map and chart has a table with the same figures; WCAG 2.2 AA is checked with axe in CI.
+
+![The Fleetscope dashboard in the light theme](https://raw.githubusercontent.com/dawidolko/Fleetscope-Platform-SvelteKit/main/docs/readme/home-light.webp)
+
+![The electric curve for Poland with the dial, the readouts and the yearly chart](https://raw.githubusercontent.com/dawidolko/Fleetscope-Platform-SvelteKit/main/docs/readme/electric-light.webp)
 
 ## Data sources
 
